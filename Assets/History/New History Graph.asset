@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04391a09e6d9fe3439afca63c463d5af, type: 3}
+  m_Name: New History Graph
+  m_EditorClassIdentifier: 
+  nodes: []
+  historyEntries:
+  - state:
+      money: 500
+      happiness: 120
+      citizens: 560
+      cardPrefabName: Card1
+    stepNumber: 0
+    cardName: Card1
+  - state:
+      money: 740
+      happiness: 90
+      citizens: 560
+      cardPrefabName: Card1 1
+    stepNumber: 1
+    cardName: Card1 1
+  - state:
+      money: 410
+      happiness: 130
+      citizens: 560
+      cardPrefabName: Card1 5
+    stepNumber: 2
+    cardName: Card1 5
+  - state:
+      money: 740
+      happiness: 90
+      citizens: 560
+      cardPrefabName: Card1 7
+    stepNumber: 3
+    cardName: Card1 7
+  - state:
+      money: 740
+      happiness: 90
+      citizens: 560
+      cardPrefabName: Card1 1
+    stepNumber: 4
+    cardName: Card1 1
+  - state:
+      money: 660
+      happiness: 210
+      citizens: 560
+      cardPrefabName: Card1
+    stepNumber: 5
+    cardName: Card1
+  - state:
+      money: 760
+      happiness: 60
+      citizens: 560
+      cardPrefabName: Card1 6
+    stepNumber: 6
+    cardName: Card1 6
+  - state:
+      money: 660
+      happiness: 210
+      citizens: 560
+      cardPrefabName: Card1 4
+    stepNumber: 7
+    cardName: Card1 4
+  - state:
+      money: 1010
+      happiness: 210
+      citizens: 560
+      cardPrefabName: Card1 2
+    stepNumber: 8
+    cardName: Card1 2
+  - state:
+      money: 630
+      happiness: 220
+      citizens: 560
+      cardPrefabName: Card1 3
+    stepNumber: 9
+    cardName: Card1 3
